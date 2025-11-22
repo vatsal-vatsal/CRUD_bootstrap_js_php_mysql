@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit (User Name)</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+    
+<!-- <div class="navbar sticky-top bg-dark d-flex justify-content-start gap-2 py-2 px-2 fw-semibold shadow">
+    <button type="button" class="btn align-self-center btn-outline-light">myDatabase</button>
+    <button type="button" class="btn align-self-center btn-sm btn-light">Add Element</button>
+</div> -->
+
+<main>
+
+<div class="container" style="max-width: 640px;">
+    <h2 class="mb-4">Edit User (username)</h1>
+
+    <form class="row g-3 needs-validation" novalidate>
+        <div class="col-md-6">
+        <label for="validationCustom01" class="form-label">Full name</label>
+        <input type="text" class="form-control" id="validationCustom01" placeholder="Full name" value="username of user that is being edited" required>
+        <div class="valid-feedback">
+            Looks good!
+        </div>
+        </div>
+        <div class="col-md-6">
+        <label for="validationCustom02" class="form-label">Phone</label>
+        <div class="input-group has-validation">
+            <span class="input-group-text">+91</span>
+            <input type="text" class="form-control" id="validationCustom02" placeholder="India Phone Number" required>
+            <div class="valid-feedback">
+                Looks good!
+            </div>
+        </div>
+        </div>
+        <div class="col-md-12">
+        <label for="validationCustomUsername" class="form-label">Email</label>
+        <div class="input-group has-validation">
+            <input type="text" class="form-control" id="validationCustomUsername" placeholder="example123" required>
+            <span class="input-group-text">@</span>
+            <input type="text" class="form-control" placeholder="hotmail" required>
+            <button class="btn btn-outline-secondary dropdown-toggle border-light-subtle" type="button" data-bs-toggle="dropdown" aria-expanded="false">.com</button>
+            <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="#">.com</a></li>
+                <li><a class="dropdown-item" href="#">.xyz</a></li>
+                <li><a class="dropdown-item" href="#">.gov</a></li>
+                <li><a class="dropdown-item" href="#">.org</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">(put in textbox itself)</a></li>
+            </ul>
+            <div class="invalid-feedback">
+                Please enter a valid Email.
+            </div>
+        </div>
+        <!-- <label for="validationCustomUsername" class="form-label">Email</label>
+        <div class="input-group has-validation">
+            <input type="email" class="form-control" id="validationCustomUsername" placeholder="Enter your Email" required>
+            <div class="invalid-feedback">
+                Please choose a username.
+            </div>
+        </div> -->
+        </div>
+        <div class="col-md-12">
+        <label for="range4" class="form-label">Age</label>
+        <input type="range" class="form-range" min="18" max="80" value="32" id="range4">
+        <output for="range4" id="rangeValue" aria-hidden="true"></output>
+        <script>
+            // This is an example script, please modify as needed
+            const rangeInput = document.getElementById('range4');
+            const rangeOutput = document.getElementById('rangeValue');
+
+            // Set initial value
+            rangeOutput.textContent = rangeInput.value;
+
+            rangeInput.addEventListener('input', function() {
+                rangeOutput.textContent = this.value;
+            });
+        </script>
+        </div>
+        <div class="col-md-6">
+        <label for="validationCustom05" class="form-label">Salary</label>
+        <div class="input-group has-validation">
+            <span class="input-group-text">₹</span>
+            <input type="text" class="form-control" id="validationCustom05" required>
+            <div class="invalid-feedback">
+                Please provide a valid Salary.
+            </div>
+
+        </div>
+        </div>
+        <div class="col-md-6">
+        <label for="validationCustom04" class="form-label">Country</label>
+        <select class="form-select" id="validationCustom04" required>
+            <option disabled selected value="">Choose...</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>Great Britain</option>
+            <option>Spain</option>
+            <option>France</option>
+        </select>
+        <div class="invalid-feedback">
+            Please select a valid state.
+        </div>
+        </div>
+        
+        <div class="d-flex justify-content-between col-12">
+            <button class="btn btn-primary justify-content-space-between" type="submit">Confirm</button>
+            <a href="index.html">
+                <button class="btn btn-danger ms-2" type="button">Cancel</button>
+            </a>
+        </div>
+    </form>
+</div>
+
+</main>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
